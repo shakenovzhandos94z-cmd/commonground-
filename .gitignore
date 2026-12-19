@@ -7,6 +7,10 @@ desktop.ini
 .idea/
 .vscode/
 
-# Local preview / logs
+# Local preview / logs / deployment metadata
 *.log
 node_modules/
+.vercel/
+
+.vercel
+.env*

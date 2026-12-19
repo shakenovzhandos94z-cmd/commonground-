@@ -6,7 +6,7 @@ CommonGround solves one specific problem: asking for help is awkward, and money 
 
 CommonGround replaces cash with **time credits**. One hour of help = one credit. Give help to earn credits, spend them on something you need, and meet the people who make a place feel like a community.
 
-**Live demo:** [shakenovzhandos94z-cmd.github.io/commonground](https://shakenovzhandos94z-cmd.github.io/commonground/) · **License:** GPL-3.0
+**Live demo (Vercel):** [commonground-steel.vercel.app](https://commonground-steel.vercel.app/) · **GitHub Pages mirror:** [shakenovzhandos94z-cmd.github.io/commonground-](https://shakenovzhandos94z-cmd.github.io/commonground-/) · **License:** GPL-3.0
 
 ![CommonGround home dashboard](docs/preview-home.png)
 
@@ -61,7 +61,7 @@ There is no build step and no dependency to install.
 
 ### Option 0 — open the hosted demo
 
-Open **[shakenovzhandos94z-cmd.github.io/commonground](https://shakenovzhandos94z-cmd.github.io/commonground/)** — no download needed. The site is served by GitHub Pages from the `main` branch.
+Open **[commonground-steel.vercel.app](https://commonground-steel.vercel.app/)** — no download needed. The primary site is hosted on Vercel; a mirror is also served by GitHub Pages at **[shakenovzhandos94z-cmd.github.io/commonground-](https://shakenovzhandos94z-cmd.github.io/commonground-/)**.
 
 ### Option 1 — just open it
 
@@ -87,6 +87,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\serve.ps1
 ├── data.js               Fictional Riverside seed data + relative-date builders
 ├── app.js                State, rendering, routing, actions, persistence
 ├── serve.ps1             Optional zero-dependency local preview server
+├── vercel.json           Vercel static hosting + security/cache headers
 ├── assets/
 │   ├── favicon.svg
 │   ├── fonts/            Fraunces (roman + italic) & DM Sans variable fonts
