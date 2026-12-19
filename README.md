@@ -6,6 +6,8 @@ CommonGround solves one specific problem: asking for help is awkward, and money 
 
 CommonGround replaces cash with **time credits**. One hour of help = one credit. Give help to earn credits, spend them on something you need, and meet the people who make a place feel like a community.
 
+**Live demo:** [shakenovzhandos94z-cmd.github.io/commonground](https://shakenovzhandos94z-cmd.github.io/commonground/) · **License:** GPL-3.0
+
 ![CommonGround home dashboard](docs/preview-home.png)
 
 ![CommonGround exchange board](docs/preview-board.png)
@@ -56,6 +58,10 @@ Everything is saved in the browser's `localStorage`, so posts, messages, plans a
 ## Run it
 
 There is no build step and no dependency to install.
+
+### Option 0 — open the hosted demo
+
+Open **[shakenovzhandos94z-cmd.github.io/commonground](https://shakenovzhandos94z-cmd.github.io/commonground/)** — no download needed. The site is served by GitHub Pages from the `main` branch.
 
 ### Option 1 — just open it
 
