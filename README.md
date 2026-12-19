@@ -127,3 +127,16 @@ CommonGround is a **complete front-end prototype**, intentionally not a producti
 - **Fonts**: [Fraunces](https://fonts.google.com/specimen/Fraunces) and [DM Sans](https://fonts.google.com/specimen/DM+Sans) from Google Fonts, licensed under the SIL Open Font License and bundled locally.
 - **Icons**: hand-drawn inline SVG in `index.html`.
 - **Everything else**: designed and built for this project.
+
+---
+
+## License
+
+The source code of CommonGround is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License v3.0** as published by the Free Software Foundation. See [LICENSE](LICENSE) for the full text.
+
+This program is distributed in the hope that it will be useful, but **without any warranty**; without even the implied warranty of merchantability or fitness for a particular purpose.
+
+Third-party assets keep their own licenses and are not relicensed by the GPL:
+
+- demo photos from Unsplash remain under the [Unsplash License](https://unsplash.com/license);
+- Fraunces and DM Sans fonts remain under the [SIL Open Font License 1.1](https://openfontlicense.org/).
